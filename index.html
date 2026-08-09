@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KODE-X — Decode Your Nature. Command Your Destiny.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit" async></script>
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+
+<!-- PARTICLE CANVAS -->
+<canvas id="particles"></canvas>
+
+<!-- TRANSLATE BAR -->
+<div id="translate-bar">
+  <div class="translate-inner">
+    <span class="translate-label">🌏 TRANSLATE</span>
+    <div id="google_translate_element"></div>
+    <div class="lang-pills">
+      <button onclick="setLang('zh-CN')" class="lang-pill">中文</button>
+      <button onclick="setLang('ja')" class="lang-pill">日本語</button>
+      <button onclick="setLang('ko')" class="lang-pill">한국어</button>
+      <button onclick="setLang('vi')" class="lang-pill">Tiếng Việt</button>
+      <button onclick="setLang('th')" class="lang-pill">ภาษาไทย</button>
+      <button onclick="setLang('id')" class="lang-pill">Bahasa</button>
+      <button onclick="setLang('tl')" class="lang-pill">Filipino</button>
+      <button onclick="setLang('hi')" class="lang-pill">हिन्दी</button>
+      <button onclick="setLang('ms')" class="lang-pill">Melayu</button>
+      <button onclick="setLang('zh-TW')" class="lang-pill">繁體</button>
+      <button onclick="setLang('ar')" class="lang-pill">العربية</button>
+      <button onclick="setLang('fa')" class="lang-pill">فارسی</button>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="logo-k">K</span><span class="logo-ode">ODE</span><span class="logo-x">-X</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#story">THE CODE</a></li>
+      <li><a href="#archetypes">THE 8</a></li>
+      <li><a href="#gallery">GALLERY</a></li>
+      <li><a href="#calculator">DECODE ME</a></li>
+      <li><a href="#coaches">COACHES</a></li>
+      <li><a href="#books">SCROLLS</a></li>
+      <li><a href="#new-signs-book">THE BOOK</a></li>
+      <li><a href="#affiliate" class="nav-cta">JOIN US</a></li>
+    </ul>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-scanline"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">— A 3000-YEAR-OLD SECRET REAWAKENED —</div>
+    <h1 class="hero-title">
+      <span class="title-line1">THE HERO</span>
+      <span class="title-line2">HAS ALWAYS</span>
+      <span class="title-line3">BEEN YOU.</span>
+    </h1>
+    <p class="hero-subtitle">You've always sensed something was off. <em>(Have you seen The Matrix?)</em> These days we chase avatars, not people — but underneath the avatar is the real you, and that is your power. KODE-X is the recognition protocol that gives it back to you.</p>
+    <div class="hero-chars-strip">
+      <div class="hero-char" data-name="MIAO" style="--col:#00f5ff">
+        <img src="images/miao.png" alt="Miao" />
+        <span>MIAO</span>
+      </div>
+      <div class="hero-char" data-name="KENJI" style="--col:#ff3a3a">
+        <img src="images/kenji.png" alt="Kenji" />
+        <span>KENJI</span>
+      </div>
+      <div class="hero-char" data-name="KAITO" style="--col:#4a9eff">
+        <img src="images/kaito.png" alt="Kaito" />
+        <span>KAITO</span>
+      </div>
+      <div class="hero-char" data-name="VEX" style="--col:#c84bff">
+        <img src="images/vex.png" alt="Vex" />
+        <span>VEX</span>
+      </div>
+      <div class="hero-char" data-name="JINX" style="--col:#00ff88">
+        <img src="images/jinx.png" alt="Jinx" />
+        <span>JINX</span>
+      </div>
+      <div class="hero-char" data-name="RAI" style="--col:#ffd700">
+        <img src="images/rai.png" alt="Rai" />
+        <span>RAI</span>
+      </div>
+      <div class="hero-char" data-name="SHIN" style="--col:#9a7fff">
+        <img src="images/shin.png" alt="Shin" />
+        <span>SHIN</span>
+      </div>
+      <div class="hero-char" data-name="YUJI" style="--col:#ff8c00">
+        <img src="images/yuji.png" alt="Yuji" />
+        <span>YUJI</span>
+      </div>
+    </div>
+    <div class="hero-ctas">
+      <a href="#calculator" class="btn-primary pulse-btn">⚡ FIND YOUR CODE</a>
+      <a href="#story" class="btn-ghost">READ THE MYTH ↓</a>
+    </div>
+    <div class="hero-tagline-jp">運命のコードを解け — Unlock the Code of Destiny</div>
+  </div>
+  <div class="hero-scroll-hint">▼</div>
+</section>
+
+<!-- STORY SECTION -->
+<section id="story">
+  <div class="container">
+    <div class="section-label">// ORIGIN PROTOCOL</div>
+    <h2 class="section-title">The Code That Predates Everything</h2>
+    <div class="story-grid">
+      <div class="story-text">
+        <p class="story-p big-first">What do you actually want? To become successful, wealthy? To be with someone who matches you? Or just to walk through the world knowing this is a game you were always built to play — and that you are something mythic underneath it all?</p>
+        <p class="story-p">Here's the secret: the avatar was never the problem. The problem is that you've been running one that was never aligned with your true inner character. Every human craves belonging — but we don't always belong to tribe, or culture, or family, or peers. Sometimes we belong to an <strong>archetype</strong>. To a power source. That is what you're about to find out.</p>
+        <p class="story-p">This isn't new. Three thousand years ago, deep in the corridors of ancient Eastern wisdom, this pattern already existed — but the power was considered too great for ordinary people to hold. Or at least, that's what the rulers believed. Generation after generation, a few carried the secret in silence, waiting for the day it could be returned to everyone: to elevate, to empower, to uplift.</p>
+        <p class="story-p">This is the hidden <strong>Kode-x</strong> of the human psyche. Not signs. Not types. Not labels. <strong>Engines</strong> — Eight Sovereign Natures, eight distinct ways of burning, eight different weapons of the spirit. And every time you perceive the pattern, the pattern gets stronger.</p>
+        <p class="story-p">Leo Kendrick, working from Sydney to Singapore, cracked the original code and married it to modern neuroscience. The result is <strong>KODE-X</strong> — a social recognition technology that makes astrology look like a horoscope in a fortune cookie. This isn't personality fluff. This is the architecture of you.</p>
+        <div class="story-quote">"The kode-x is the clear blade that cuts through illusion — the small master key of humans that unlocks some of the biggest questions."</div>
+      </div>
+      <div class="story-visual">
+        <div class="octagon-ring">
+          <div class="oct-center">K<br/>O<br/>D<br/>E<br/>X</div>
+          <div class="oct-node" style="--ang:0deg;--col:#00f5ff">MIAO</div>
+          <div class="oct-node" style="--ang:45deg;--col:#ff3a3a">KENJI</div>
+          <div class="oct-node" style="--ang:90deg;--col:#4a9eff">KAITO</div>
+          <div class="oct-node" style="--ang:135deg;--col:#c84bff">VEX</div>
+          <div class="oct-node" style="--ang:180deg;--col:#00ff88">JINX</div>
+          <div class="oct-node" style="--ang:225deg;--col:#ffd700">RAI</div>
+          <div class="oct-node" style="--ang:270deg;--col:#9a7fff">SHIN</div>
+          <div class="oct-node" style="--ang:315deg;--col:#ff8c00">YUJI</div>
+        </div>
+      </div>
+    </div>
+    <div class="story-grid" style="margin-top:40px;">
+      <div class="story-text" style="max-width:820px;">
+        <p class="story-p">Every time you touch the amulet of wealth and protection, you find yourself richer and more secure. Every time you give the gift of this perception to someone else, you grow the love in your life. It's not just an act of kindness — it's an act of intelligent perception. Because once you see that the people you know, their physical traits, their mental patterns, their behaviour, line up perfectly with this system, you start to see how every other attempt to describe humanity was hollow and full of confusion.</p>
+        <p class="story-p">The blade divides so that it can unite in a higher way, with better organisation. Use it wisely. Your intuition is far from dead. You've got this.</p>
+      </div>
+    </div>
+    <div class="vs-strip">
+      <div class="vs-item"><span class="vs-bad">Astrology ✗</span><span class="vs-desc">Vague. Seasonal. Untestable.</span></div>
+      <div class="vs-divider">vs</div>
+      <div class="vs-item"><span class="vs-bad">Myers-Briggs ✗</span><span class="vs-desc">Changes with your mood.</span></div>
+      <div class="vs-divider">vs</div>
+      <div class="vs-item"><span class="vs-good">KODE-X ✓</span><span class="vs-desc">Fixed at birth. Verified by the world.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ARCHETYPES SECTION -->
+<section id="archetypes">
+  <div class="container">
+    <div class="section-label">// THE SOVEREIGN PANTHEON</div>
+    <h2 class="section-title">The Eight Icons</h2>
+    <p class="section-sub">Each one is a power. Each one is a story. Each one is potentially <em>you</em>.</p>
+
+    <!-- MIAO -->
+    <div class="archetype-card" id="arch-miao" data-color="#00f5ff">
+      <div class="arch-img-wrap">
+        <img src="images/miao.png" alt="Miao the Huntress" class="arch-img" />
+        <div class="arch-glow" style="--col:#00f5ff"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">01</div>
+        <div class="arch-archetype">THE HUNTRESS</div>
+        <h3 class="arch-name" style="color:#00f5ff">MIAO</h3>
+        <div class="arch-power">✦ Veil of Allure</div>
+        <p class="arch-lore">She does not chase. She selects. Miao's strength is not speed — it is precision born from depth. Her system carries what others release, giving her an intelligence of emotional terrain that cannot be faked or taught. She moves through the world with the authority of a woman who has never needed permission. Independent, strong, and deliberate — the Huntress does not beg entry. She decides who is worth her presence.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Magnetic Intelligence</span>
+              <span class="tag">Strategic Patience</span>
+              <span class="tag">Reads Rooms Instantly</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Deep Loyalty</span>
+              <span class="tag">Selective Warmth</span>
+              <span class="tag">Carries Memory</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Obsessive Depth</span>
+              <span class="tag">Holds Grudges Forever</span>
+              <span class="tag">Can't Let Go</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">KENJI</span>
+          <span class="pair-tag attract">RAI</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">JINX</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#00f5ff">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- KENJI -->
+    <div class="archetype-card reverse" id="arch-kenji" data-color="#ff3a3a">
+      <div class="arch-img-wrap">
+        <img src="images/kenji.png" alt="Kenji the Warrior" class="arch-img" />
+        <div class="arch-glow" style="--col:#ff3a3a"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">02</div>
+        <div class="arch-archetype">THE WARRIOR</div>
+        <h3 class="arch-name" style="color:#ff3a3a">KENJI</h3>
+        <div class="arch-power">✦ Fang of Steel</div>
+        <p class="arch-lore">In any room he enters, the energy shifts. Not because he demands it — because physics does. Kenji is the Combustion Engine. He launches with an intensity that other types observe in stunned silence — because when his system ignites, it burns everything in its path. Low baseline means the vacuum is real, and it drives him toward targets with a hunger that looks like aggression to those who don't understand the architecture. The Warrior doesn't wait for the signal. He is the signal.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Lethal Clarity</span>
+              <span class="tag">Rapid Execution</span>
+              <span class="tag">Cuts to Core</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Fierce Protector</span>
+              <span class="tag">Loyal to the Bone</span>
+              <span class="tag">Honest to a Fault</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Burns Bridges Fast</span>
+              <span class="tag">Impatient</span>
+              <span class="tag">Exhausts People</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">MIAO</span>
+          <span class="pair-tag attract">YUJI</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">SHIN</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#ff3a3a">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- KAITO -->
+    <div class="archetype-card" id="arch-kaito" data-color="#4a9eff">
+      <div class="arch-img-wrap">
+        <img src="images/kaito.png" alt="Kaito the Alchemist" class="arch-img" />
+        <div class="arch-glow" style="--col:#4a9eff"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">03</div>
+        <div class="arch-archetype">THE ALCHEMIST</div>
+        <h3 class="arch-name" style="color:#4a9eff">KAITO</h3>
+        <div class="arch-power">✦ Compass of Storms</div>
+        <p class="arch-lore">He was never supposed to fit. The grid was built by others, for others, and Kaito has always known it. His vault runs deep — and while others exhaust themselves burning through stimulation, Kaito conserves. That conservation is not weakness; it is strategy. When the lights go out and the grid collapses, everyone turns to the one who stored what mattered. The Alchemist does not announce his reserves. He simply still has them when no one else does.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Pattern Archivist</span>
+              <span class="tag">Sees What Others Miss</span>
+              <span class="tag">Multi-dimensional Thinking</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Deeply Private</span>
+              <span class="tag">Philosophical Soul</span>
+              <span class="tag">Surprising Warmth</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Vanishes Without Warning</span>
+              <span class="tag">Emotionally Guarded</span>
+              <span class="tag">Lives in Head</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">SHIN</span>
+          <span class="pair-tag attract">VEX</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">RAI</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#4a9eff">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- VEX -->
+    <div class="archetype-card reverse" id="arch-vex" data-color="#c84bff">
+      <div class="arch-img-wrap">
+        <img src="images/vex.png" alt="Vex the Maiden" class="arch-img" />
+        <div class="arch-glow" style="--col:#c84bff"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">04</div>
+        <div class="arch-archetype">THE MAIDEN</div>
+        <h3 class="arch-name" style="color:#c84bff">VEX</h3>
+        <div class="arch-power">✦ Spark of Genesis</div>
+        <p class="arch-lore">She moves like lightning across domains — restless, electric, impossible to hold in place once the spark has jumped. Vex carries the DS fire in a form that looks deceptively soft until you watch what she leaves behind. Her pursuit is relentless, her instincts alive to every shift in the environment. The Maiden doesn't wait to be shaped by the world. She shapes it first — and vanishes before the world realises what happened.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Radical Imagination</span>
+              <span class="tag">Synesthetic Genius</span>
+              <span class="tag">Non-linear Thinker</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Intensely Expressive</span>
+              <span class="tag">Loyal to Vision</span>
+              <span class="tag">Childlike Wonder</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Abandons Projects</span>
+              <span class="tag">Restless</span>
+              <span class="tag">Overwhelms Others</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">KAITO</span>
+          <span class="pair-tag attract">JINX</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">YUJI</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#c84bff">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- JINX -->
+    <div class="archetype-card" id="arch-jinx" data-color="#00ff88">
+      <div class="arch-img-wrap">
+        <img src="images/jinx.png" alt="Jinx the Queen" class="arch-img" />
+        <div class="arch-glow" style="--col:#00ff88"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">05</div>
+        <div class="arch-archetype">THE QUEEN</div>
+        <h3 class="arch-name" style="color:#00ff88">JINX</h3>
+        <div class="arch-power">✦ Blade of Flux</div>
+        <p class="arch-lore">She doesn't occupy the room. She owns it from stillness. The Queen's authority is not performed — it is radiated. Jinx carries the DD architecture at its most sovereign: her energy is protected, her commitments rare, her decisions final. When she does move, the signal persists long after the action. She rewrites the rules of a rigged game not through speed, but through the weight of a position held so long it becomes law.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Lateral Brilliance</span>
+              <span class="tag">Rapid Rule-breaking</span>
+              <span class="tag">Systems Hacker</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Feverishly Alive</span>
+              <span class="tag">Wildly Generous</span>
+              <span class="tag">Impossible to Bore</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Self-destructive Cycles</span>
+              <span class="tag">Trust Issues</span>
+              <span class="tag">Burned By Own Fire</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">VEX</span>
+          <span class="pair-tag attract">KENJI</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">MIAO</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#00ff88">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- RAI -->
+    <div class="archetype-card reverse" id="arch-rai" data-color="#ffd700">
+      <div class="arch-img-wrap">
+        <img src="images/rai.png" alt="Rai the King" class="arch-img" />
+        <div class="arch-glow" style="--col:#ffd700"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">06</div>
+        <div class="arch-archetype">THE KING</div>
+        <h3 class="arch-name" style="color:#ffd700">RAI</h3>
+        <div class="arch-power">✦ Crown of Command</div>
+        <p class="arch-lore">Rai doesn't seize power. Rai <em>is</em> the gravity around which power organises itself. His neurochemical architecture runs deep — signals that enter his system don't vanish, they accumulate into a force that bends the field around him. The King holds vision beyond what the moment demands. He remembers what others have already forgotten. That depth of memory, that refusal to release what matters — this is not stubbornness. It is command.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Absolute Strategic Vision</span>
+              <span class="tag">Long-game Thinker</span>
+              <span class="tag">Natural Commander</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Selectively Devoted</span>
+              <span class="tag">Cold to Most</span>
+              <span class="tag">Burning Loyalty to Few</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Ruthless</span>
+              <span class="tag">Isolated by Power</span>
+              <span class="tag">Cannot Share Control</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">MIAO</span>
+          <span class="pair-tag attract">SHIN</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">KAITO</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#ffd700">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- SHIN -->
+    <div class="archetype-card" id="arch-shin" data-color="#9a7fff">
+      <div class="arch-img-wrap">
+        <img src="images/shin.png" alt="Shin the Mystic" class="arch-img" />
+        <div class="arch-glow" style="--col:#9a7fff"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">07</div>
+        <div class="arch-archetype">THE MYSTIC</div>
+        <h3 class="arch-name" style="color:#9a7fff">SHIN</h3>
+        <div class="arch-power">✦ Eye of the Void</div>
+        <p class="arch-lore">Shin doesn't seek completion from the outside because she already carries a fullness that others have spent their whole lives chasing. Her clarity isn't performance — it's architecture. The Mystic reads the room not through intuition borrowed from fear, but through a stillness so deep it becomes its own kind of sight. She sees what assembles beneath the surface of every silence, every shift. That is her power.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Sees Everything</span>
+              <span class="tag">Reads 10 Moves Ahead</span>
+              <span class="tag">Pattern Prophesy</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Still Waters</span>
+              <span class="tag">Rare But Absolute Love</span>
+              <span class="tag">Ancient Compassion</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Paralysed by Insight</span>
+              <span class="tag">Can't Trust Easily</span>
+              <span class="tag">Seen Too Much</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">KAITO</span>
+          <span class="pair-tag attract">RAI</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">KENJI</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#9a7fff">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+    <!-- YUJI -->
+    <div class="archetype-card reverse" id="arch-yuji" data-color="#ff8c00">
+      <div class="arch-img-wrap">
+        <img src="images/yuji.png" alt="Yuji the Knight" class="arch-img" />
+        <div class="arch-glow" style="--col:#ff8c00"></div>
+      </div>
+      <div class="arch-content">
+        <div class="arch-number">08</div>
+        <div class="arch-archetype">THE KNIGHT</div>
+        <h3 class="arch-name" style="color:#ff8c00">YUJI</h3>
+        <div class="arch-power">✦ Shield of Life</div>
+        <p class="arch-lore">You are the one still standing when the chaos has cleared. Your baseline is unshakeable — not because the storm doesn't reach you, but because your system processes it and returns to zero before others have even finished reacting. The Knight doesn't need the roar of the crowd. His power is structural, his stability geological. Yuji anchors the people who matter without asking for recognition. That is the blade.</p>
+        <div class="arch-traits">
+          <div class="trait-group">
+            <div class="trait-label">MIND</div>
+            <div class="trait-tags">
+              <span class="tag">Deep Structural Thinking</span>
+              <span class="tag">Long Memory</span>
+              <span class="tag">Practical Genius</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">HEART</div>
+            <div class="trait-tags">
+              <span class="tag">Anchor of the Group</span>
+              <span class="tag">Unconditional</span>
+              <span class="tag">Quietly Enormous</span>
+            </div>
+          </div>
+          <div class="trait-group">
+            <div class="trait-label">EDGE</div>
+            <div class="trait-tags">
+              <span class="tag">Invisible Until Gone</span>
+              <span class="tag">Carries Everyone</span>
+              <span class="tag">Self-Last Always</span>
+            </div>
+          </div>
+        </div>
+        <div class="arch-pairs">
+          <span class="pair-label">DRAWN TO →</span>
+          <span class="pair-tag attract">KENJI</span>
+          <span class="pair-tag attract">MIAO</span>
+          <span class="pair-label">CLASH WITH →</span>
+          <span class="pair-tag clash">VEX</span>
+        </div>
+        <a href="#books" class="arch-book-btn" style="--col:#ff8c00">📖 GET THE SCROLL</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SIGNS GALLERY / CAROUSEL SECTION -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-label">// VISUAL ARCHIVE</div>
+    <h2 class="section-title">The Faces of the Code</h2>
+    <p class="section-sub">Eight signs. Eight engines. See them all in motion.</p>
+  </div>
+  <div class="carousel-wrap">
+    <div class="carousel-track-outer">
+      <div class="carousel-track">
+        <div class="carousel-slide" style="--slide-col:#00f5ff">
+          <img src="images/carousel/miao.jpg" alt="Miao — The Huntress" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Huntress</div>
+            <div class="carousel-slide-name">MIAO</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#9a7fff">
+          <img src="images/carousel/shin.jpg" alt="Shin — The Mystic" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Mystic</div>
+            <div class="carousel-slide-name">SHIN</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#4a9eff">
+          <img src="images/carousel/kaito.jpg" alt="Kaito — The Alchemist" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Alchemist</div>
+            <div class="carousel-slide-name">KAITO</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#ffd700">
+          <img src="images/carousel/rai.jpg" alt="Rai — The King" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The King</div>
+            <div class="carousel-slide-name">RAI</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#ff8c00">
+          <img src="images/carousel/yuji.jpg" alt="Yuji — The Knight" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Knight</div>
+            <div class="carousel-slide-name">YUJI</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#c84bff">
+          <img src="images/carousel/vex.jpg" alt="Vex — The Maiden" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Maiden</div>
+            <div class="carousel-slide-name">VEX</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#ff3a3a">
+          <img src="images/carousel/kenji.jpg" alt="Kenji — The Warrior" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Warrior</div>
+            <div class="carousel-slide-name">KENJI</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#00ff88">
+          <img src="images/carousel/jinx.jpg" alt="Jinx — The Queen" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Queen</div>
+            <div class="carousel-slide-name">JINX</div>
+          </div>
+        </div>
+        <!-- duplicate set for seamless infinite loop -->
+        <div class="carousel-slide" style="--slide-col:#00f5ff">
+          <img src="images/carousel/miao.jpg" alt="Miao — The Huntress" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Huntress</div>
+            <div class="carousel-slide-name">MIAO</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#9a7fff">
+          <img src="images/carousel/shin.jpg" alt="Shin — The Mystic" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Mystic</div>
+            <div class="carousel-slide-name">SHIN</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#4a9eff">
+          <img src="images/carousel/kaito.jpg" alt="Kaito — The Alchemist" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Alchemist</div>
+            <div class="carousel-slide-name">KAITO</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#ffd700">
+          <img src="images/carousel/rai.jpg" alt="Rai — The King" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The King</div>
+            <div class="carousel-slide-name">RAI</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#ff8c00">
+          <img src="images/carousel/yuji.jpg" alt="Yuji — The Knight" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Knight</div>
+            <div class="carousel-slide-name">YUJI</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#c84bff">
+          <img src="images/carousel/vex.jpg" alt="Vex — The Maiden" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Maiden</div>
+            <div class="carousel-slide-name">VEX</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#ff3a3a">
+          <img src="images/carousel/kenji.jpg" alt="Kenji — The Warrior" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Warrior</div>
+            <div class="carousel-slide-name">KENJI</div>
+          </div>
+        </div>
+        <div class="carousel-slide" style="--slide-col:#00ff88">
+          <img src="images/carousel/jinx.jpg" alt="Jinx — The Queen" />
+          <div class="carousel-slide-glow"></div>
+          <div class="carousel-slide-overlay">
+            <div class="carousel-slide-arche">The Queen</div>
+            <div class="carousel-slide-name">JINX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW SIGNS BOOK SECTION -->
+<section id="new-signs-book">
+  <div class="container">
+    <div class="section-label">// THE SOURCE TEXT</div>
+    <h2 class="section-title">The New Signs</h2>
+    <p class="section-sub">The full book behind the code. The 8 archetypes that will replace astrology — laid out end to end.</p>
+    <div class="book-feature-grid">
+      <div class="book-feature-cover-wrap">
+        <a href="book_download/the_new_signs_book.pdf" download class="book-feature-link">
+          <img src="images/book_cover/new_signs_cover.jpg" alt="The New Signs — by Leo Kendrick" class="book-feature-cover" />
+          <div class="book-feature-download-badge">⬇ PDF</div>
+        </a>
+      </div>
+      <div class="book-feature-content">
+        <h3>By Leo Kendrick</h3>
+        <p>This is the origin document — the complete framework behind every archetype on this site. <strong>The New Signs</strong> lays out the eight engines in full: the neuroscience, the mythology, the shadow sides, the pairings, and the recognition protocol that makes astrology look like a fortune cookie.</p>
+        <p>Read it once and you'll never see people the same way again. Click the cover to download the full book, free.</p>
+        <a href="book_download/the_new_signs_book.pdf" download class="btn-primary book-feature-dl-btn">⬇ DOWNLOAD THE FULL BOOK</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALCULATOR SECTION -->
+<section id="calculator">
+  <div class="container">
+    <div class="section-label">// RECOGNITION PROTOCOL</div>
+    <h2 class="section-title">Decode Your Nature</h2>
+    <p class="section-sub">Born on a specific day, in a specific pattern of time. Your code was set before you had language. Let's find it.</p>
+    <div class="calc-wrapper">
+      <div class="calc-card">
+        <div class="calc-header">
+          <div class="calc-icon">⬡</div>
+          <h3>Enter Your Birth Data</h3>
+          <p>Your date of birth carries the original signal. Trust the math.</p>
+        </div>
+        <div class="calc-form">
+          <div class="calc-field">
+            <label>DATE OF BIRTH</label>
+            <input type="date" id="calc-dob" min="1919-01-01" max="2030-12-31" />
+          </div>
+          <div class="calc-field">
+            <label>YOUR GENDER ENERGY</label>
+            <div class="gender-toggle">
+              <button class="gender-btn active" id="btn-male" onclick="selectGender('male')">♂ MALE</button>
+              <button class="gender-btn" id="btn-female" onclick="selectGender('female')">♀ FEMALE</button>
+            </div>
+          </div>
+          <button class="calc-submit" onclick="runCalculator()">
+            <span class="calc-btn-text">⚡ REVEAL MY CODE</span>
+            <div class="calc-btn-glow"></div>
+          </button>
+        </div>
+        <div id="calc-result" class="calc-result hidden">
+          <div class="result-flash"></div>
+          <div class="result-label">YOUR SOVEREIGN ARCHETYPE</div>
+          <div id="result-icon" class="result-icon"></div>
+          <div id="result-name" class="result-name"></div>
+          <div id="result-archetype" class="result-archetype"></div>
+          <div id="result-power" class="result-power"></div>
+          <div id="result-desc" class="result-desc"></div>
+          <div id="result-img-wrap" class="result-img-wrap">
+            <img id="result-img" src="" alt="" />
+          </div>
+          <div class="result-actions">
+            <a href="#books" class="btn-primary" id="result-book-btn">📖 GET MY SCROLL</a>
+            <button onclick="shareResult()" class="btn-ghost">🔗 SHARE MY CODE</button>
+          </div>
+        </div>
+      </div>
+      <div class="calc-lore">
+        <h4>How Ancient Wisdom Meets Modern Science</h4>
+        <p>The KODE-X system decodes your natal neurochemical signature — the specific dopamine architecture imprinted on your brain at the precise moment of your birth. This isn't random. Nature runs a precise 3000-year-old pattern, cycling through Eight distinct biological blueprints.</p>
+        <p>Your date of birth locates you in that cycle. Your result is fixed. It doesn't change with your mood, your bad day, or your Instagram aesthetic. It is the underlying operating system — the code that was already running before you knew you were running.</p>
+        <div class="calc-lore-stats">
+          <div class="lore-stat">
+            <div class="lore-num">8</div>
+            <div class="lore-txt">Sovereign Types</div>
+          </div>
+          <div class="lore-stat">
+            <div class="lore-num">3000</div>
+            <div class="lore-txt">Years of Pattern</div>
+          </div>
+          <div class="lore-stat">
+            <div class="lore-num">∞</div>
+            <div class="lore-txt">Applications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COACHES SECTION -->
+<section id="coaches">
+  <div class="container">
+    <div class="section-label">// YOUR GUIDES</div>
+    <h2 class="section-title">Meet Your Coaches</h2>
+    <p class="section-sub">Real humans who know the code. Ready to translate it into your life — love, career, family, artistry, power.</p>
+    <div class="coaches-grid">
+
+      <div class="coach-card">
+        <div class="coach-img-wrap">
+          <img src="images/coach1.png" alt="Coach Yuna" />
+          <div class="coach-badge" style="--col:#00f5ff">LOVE & DATING</div>
+        </div>
+        <div class="coach-content">
+          <h3 class="coach-name">YUNA PARK</h3>
+          <div class="coach-code">Code: MIAO · The Huntress</div>
+          <p class="coach-bio">Yuna has helped over 400 people in Sydney and Seoul decode their relational blind spots using KODE-X. She specialises in attraction dynamics, first impressions, and breaking patterns that keep brilliant people single. Sharp, direct, and somehow still the warmest person in any room.</p>
+          <div class="coach-specialties">
+            <span>💖 Dating & Attraction</span>
+            <span>💑 Relationships</span>
+            <span>🔮 Type Compatibility</span>
+          </div>
+          <a href="#affiliate" class="coach-cta">Book a Session →</a>
+        </div>
+      </div>
+
+      <div class="coach-card">
+        <div class="coach-img-wrap">
+          <img src="images/coach2.png" alt="Coach Ren" />
+          <div class="coach-badge" style="--col:#ff3a3a">CAREER & POWER</div>
+        </div>
+        <div class="coach-content">
+          <h3 class="coach-name">REN TANAKA</h3>
+          <div class="coach-code">Code: RAI · The Shogun</div>
+          <p class="coach-bio">Ren started as a startup founder, burned it all down, and rebuilt it with the KODE-X framework. Now he coaches founders, creatives, and anyone who feels like they've been playing the wrong game. He speaks in outcomes, not feelings — but he gets results nobody else does.</p>
+          <div class="coach-specialties">
+            <span>🚀 Career Strategy</span>
+            <span>⚔️ Power Dynamics</span>
+            <span>💰 Success Patterning</span>
+          </div>
+          <a href="#affiliate" class="coach-cta">Book a Session →</a>
+        </div>
+      </div>
+
+      <div class="coach-card">
+        <div class="coach-img-wrap">
+          <img src="images/coach3.png" alt="Coach Mei" />
+          <div class="coach-badge" style="--col:#9a7fff">FAMILY & SOUL</div>
+        </div>
+        <div class="coach-content">
+          <h3 class="coach-name">MEI CHEN</h3>
+          <div class="coach-code">Code: SHIN · The Oracle</div>
+          <p class="coach-bio">Mei has a gift that clients describe as unsettling — she sees the version of you that you're pretending not to be. Working across Singapore and Melbourne, she specialises in family constellations, ancestral pattern-breaking, and the deep question of who you become when nobody's watching.</p>
+          <div class="coach-specialties">
+            <span>👨‍👩‍👧 Family Systems</span>
+            <span>🌿 Soul-work</span>
+            <span>🧬 Ancestral Patterns</span>
+          </div>
+          <a href="#affiliate" class="coach-cta">Book a Session →</a>
+        </div>
+      </div>
+
+      <div class="coach-card">
+        <div class="coach-img-wrap">
+          <img src="images/coach4.png" alt="Coach Hiro" />
+          <div class="coach-badge" style="--col:#c84bff">ARTISTRY & CRAFT</div>
+        </div>
+        <div class="coach-content">
+          <h3 class="coach-name">HIRO SANTOS</h3>
+          <div class="coach-code">Code: VEX · The Artisan</div>
+          <p class="coach-bio">Hiro is the coach for people who create — musicians, designers, writers, filmmakers, anyone who has a vision and keeps sabotaging it. He uses KODE-X to help creatives understand their own rhythms, remove their blocks, and make the work that was always inside them waiting to get out.</p>
+          <div class="coach-specialties">
+            <span>🎨 Creative Unblocking</span>
+            <span>🎵 Artistic Identity</span>
+            <span>✨ Expression & Style</span>
+          </div>
+          <a href="#affiliate" class="coach-cta">Book a Session →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BOOKS SECTION -->
+<section id="books">
+  <div class="container">
+    <div class="section-label">// THE ANCIENT SCROLLS</div>
+    <h2 class="section-title">The Eight Primers</h2>
+    <p class="section-sub">One book for each code. Your personal deep-dive. Read yours and understand why your whole life suddenly makes sense.</p>
+    <div class="books-grid">
+
+      <div class="book-card" style="--col:#00f5ff">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #001a20 0%, #003340 50%, #00f5ff20 100%);">
+            <img src="images/miao.png" alt="Miao" class="book-char-img" />
+            <div class="book-title-overlay">THE HUNTRESS<br/><span>MIAO</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Huntress — MIAO</div>
+          <div class="book-desc">The secrets of magnetic power, the art of selective prey, and why nothing in your life needs to be chased.</div>
+          <a href="mini_books/08_the_huntress.pdf" download class="book-dl-btn" style="--col:#00f5ff">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#ff3a3a">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #1a0000 0%, #330010 50%, #ff3a3a20 100%);">
+            <img src="images/kenji.png" alt="Kenji" class="book-char-img" />
+            <div class="book-title-overlay">THE WARRIOR<br/><span>KENJI</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Warrior — KENJI</div>
+          <div class="book-desc">The discipline of clean power, the cost of burning too bright, and how to be lethal without being alone.</div>
+          <a href="mini_books/05_the_warrior.pdf" download class="book-dl-btn" style="--col:#ff3a3a">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#4a9eff">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #001020 0%, #002040 50%, #4a9eff20 100%);">
+            <img src="images/kaito.png" alt="Kaito" class="book-char-img" />
+            <div class="book-title-overlay">THE ALCHEMIST<br/><span>KAITO</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Alchemist — KAITO</div>
+          <div class="book-desc">The advantage of the vault, the power of conservation, and why your reserves become your greatest weapon when everyone else runs dry.</div>
+          <a href="mini_books/01_the_alchemist.pdf" download class="book-dl-btn" style="--col:#4a9eff">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#c84bff">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #100020 0%, #200040 50%, #c84bff20 100%);">
+            <img src="images/vex.png" alt="Vex" class="book-char-img" />
+            <div class="book-title-overlay">THE MAIDEN<br/><span>VEX</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Maiden — VEX</div>
+          <div class="book-desc">The physics of electric pursuit, the restlessness that makes you, and how to direct your fire before the spark burns out.</div>
+          <a href="mini_books/04_the_maiden.pdf" download class="book-dl-btn" style="--col:#c84bff">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#00ff88">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #001a0e 0%, #003020 50%, #00ff8820 100%);">
+            <img src="images/jinx.png" alt="Jinx" class="book-char-img" />
+            <div class="book-title-overlay">THE QUEEN<br/><span>JINX</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Queen — JINX</div>
+          <div class="book-desc">The anatomy of sovereign power, the art of authority through stillness, and what it means to hold dominion without burning energy to prove it.</div>
+          <a href="mini_books/06_the_queen.pdf" download class="book-dl-btn" style="--col:#00ff88">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#ffd700">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #1a1400 0%, #332800 50%, #ffd70020 100%);">
+            <img src="images/rai.png" alt="Rai" class="book-char-img" />
+            <div class="book-title-overlay">THE KING<br/><span>RAI</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The King — RAI</div>
+          <div class="book-desc">The anatomy of command, the price of the crown, and what it costs to be the person the world can't ignore.</div>
+          <a href="mini_books/07_the_king.pdf" download class="book-dl-btn" style="--col:#ffd700">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#9a7fff">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #0e0020 0%, #1a0040 50%, #9a7fff20 100%);">
+            <img src="images/shin.png" alt="Shin" class="book-char-img" />
+            <div class="book-title-overlay">THE MYSTIC<br/><span>SHIN</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Mystic — SHIN</div>
+          <div class="book-desc">The burden of seeing everything, the wisdom of stillness, and how to live fully in a world that moves too slow for you.</div>
+          <a href="mini_books/02_the_mystic.pdf" download class="book-dl-btn" style="--col:#9a7fff">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+      <div class="book-card" style="--col:#ff8c00">
+        <div class="book-cover-wrap">
+          <div class="book-cover" style="background: linear-gradient(135deg, #1a0800 0%, #331500 50%, #ff8c0020 100%);">
+            <img src="images/yuji.png" alt="Yuji" class="book-char-img" />
+            <div class="book-title-overlay">THE KNIGHT<br/><span>YUJI</span></div>
+          </div>
+        </div>
+        <div class="book-info">
+          <div class="book-name">The Knight — YUJI</div>
+          <div class="book-desc">The weight of being necessary, the art of holding without breaking, and when to finally put yourself first.</div>
+          <a href="mini_books/03_the_knight.pdf" download class="book-dl-btn" style="--col:#ff8c00">⬇ DOWNLOAD SCROLL</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AFFILIATE / JOIN SECTION -->
+<section id="affiliate">
+  <div class="container">
+    <div class="section-label">// BUSINESS PROTOCOL</div>
+    <h2 class="section-title">Become Part of the Code</h2>
+    <p class="section-sub">KODE-X is more than a discovery — it's a movement. And movements need architects.</p>
+    <div class="aff-grid">
+      <div class="aff-content">
+        <h3 class="aff-sub-title">Two Ways In</h3>
+        <div class="aff-options">
+          <div class="aff-option">
+            <div class="aff-opt-icon" style="color:#ffd700">⚔️</div>
+            <h4>BECOME A CERTIFIED COACH</h4>
+            <p>Learn the complete KODE-X framework from Leo Kendrick's original training. Work one-on-one with clients across love, career, family and artistry. Build a practice that runs on a system that actually works.</p>
+            <ul class="aff-list">
+              <li>✓ Full KODE-X Certification Program</li>
+              <li>✓ Access to Complete IP Library</li>
+              <li>✓ Ongoing Mentorship</li>
+              <li>✓ Listed on KODE-X Coach Directory</li>
+            </ul>
+          </div>
+          <div class="aff-option">
+            <div class="aff-opt-icon" style="color:#00f5ff">🌐</div>
+            <h4>BECOME AN AFFILIATE</h4>
+            <p>Introduce KODE-X to your network, your community, your audience. Every referral earns you revenue on books, sessions, and courses. No hard sell. The system sells itself — you just have to introduce it.</p>
+            <ul class="aff-list">
+              <li>✓ Commission on Books & Sessions</li>
+              <li>✓ Custom Affiliate Link & Dashboard</li>
+              <li>✓ Marketing Assets Package</li>
+              <li>✓ Monthly Strategy Calls</li>
+            </ul>
+          </div>
+        </div>
+        <div class="aff-creator">
+          <div class="aff-creator-img">
+            <div class="creator-placeholder">LK</div>
+          </div>
+          <div class="aff-creator-text">
+            <div class="creator-name">Leo Kendrick</div>
+            <div class="creator-title">Creator of KODE-X · Sydney, Australia</div>
+            <p>Twenty years building this. The system works because it's real — not a framework I invented at a weekend workshop, but a pattern that runs through every human who ever lived. I'm looking for people who get it, who want to use it, and who want to build something that matters.</p>
+          </div>
+        </div>
+      </div>
+      <div class="aff-form-wrap">
+        <div class="aff-form-card">
+          <h3>Request the Business Brochure</h3>
+          <p>Tell us a little about yourself. We'll send you the full affiliate & coach opportunity pack within 24 hours.</p>
+          <form id="affiliate-form" onsubmit="submitAffForm(event)">
+            <div class="form-field">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-field">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-field">
+              <label>City / Country</label>
+              <input type="text" placeholder="e.g. Sydney, Australia" />
+            </div>
+            <div class="form-field">
+              <label>I'm interested in...</label>
+              <select>
+                <option value="">Select your path</option>
+                <option value="coach">Becoming a KODE-X Coach</option>
+                <option value="affiliate">Affiliate Partner Program</option>
+                <option value="both">Both — Show Me Everything</option>
+                <option value="curious">Just exploring for now</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Your KODE-X Type (if known)</label>
+              <input type="text" placeholder="e.g. MIAO / The Huntress" />
+            </div>
+            <button type="submit" class="btn-primary full-width">🔮 SEND ME THE BROCHURE</button>
+          </form>
+          <div id="form-success" class="form-success hidden">
+            <div class="success-icon">✓</div>
+            <h4>You're In The System</h4>
+            <p>We'll be in touch within 24 hours. The code always finds the right people.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">KODE-X</div>
+        <p class="footer-tagline">A recognition protocol for the sovereign human. Built on 3000 years of pattern. Applied to the world you live in now.</p>
+        <p class="footer-credit">Created by <strong>Leo Kendrick</strong> · Sydney, Australia · All rights reserved. IP protected.</p>
+      </div>
+      <div class="footer-links">
+        <h4>NAVIGATE</h4>
+        <ul>
+          <li><a href="#story">The Code</a></li>
+          <li><a href="#archetypes">The Eight</a></li>
+          <li><a href="#calculator">Decode Me</a></li>
+          <li><a href="#coaches">Coaches</a></li>
+          <li><a href="#books">Scrolls</a></li>
+          <li><a href="#affiliate">Join Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-types">
+        <h4>THE EIGHT</h4>
+        <ul>
+          <li><a href="#arch-miao">Miao — The Huntress</a></li>
+          <li><a href="#arch-kenji">Kenji — The Warrior</a></li>
+          <li><a href="#arch-kaito">Kaito — The Exile</a></li>
+          <li><a href="#arch-vex">Vex — The Artisan</a></li>
+          <li><a href="#arch-jinx">Jinx — The Mage</a></li>
+          <li><a href="#arch-rai">Rai — The Shogun</a></li>
+          <li><a href="#arch-shin">Shin — The Oracle</a></li>
+          <li><a href="#arch-yuji">Yuji — The Guardian</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 KODE-X · Leo Kendrick IP · All rights reserved.</div>
+      <div class="footer-jp">運命のコードを解け</div>
+    </div>
+  </div>
+</footer>
+
+<script src="calculator.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
