@@ -969,14 +969,18 @@ body {
 }
 .coach-img-wrap {
   position: relative;
-  height: 280px;
+  height: 300px;
   overflow: hidden;
+  background: radial-gradient(circle at 50% 30%, rgba(255,255,255,0.04), rgba(0,0,0,0.4));
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 .coach-img-wrap img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top;
+  object-fit: contain;
+  object-position: center 8%;
   transition: transform 0.4s;
 }
 .coach-card:hover .coach-img-wrap img { transform: scale(1.04); }
@@ -1357,12 +1361,50 @@ body {
 .footer-links a:hover,
 .footer-types a:hover { color: var(--accent); }
 
+.footer-book-call {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  padding: 32px;
+  margin: 8px 0 32px;
+  background: linear-gradient(135deg, rgba(0,245,255,0.06), rgba(200,75,255,0.06));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  flex-wrap: wrap;
+}
+.footer-book-call-text h4 {
+  font-family: var(--font-head);
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+.footer-book-call-text p {
+  font-size: 14px;
+  color: rgba(255,255,255,0.5);
+  max-width: 520px;
+}
+.footer-book-call-text p a,
+.footer-copy a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.footer-book-call-text p a:hover,
+.footer-copy a:hover { text-decoration: underline; }
+.footer-book-call-btn {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding-top: 32px;
   border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+  gap: 12px;
 }
 .footer-copy { font-size: 13px; color: rgba(255,255,255,0.2); }
 .footer-jp {
@@ -1416,6 +1458,8 @@ body {
   .books-grid { grid-template-columns: 1fr 1fr; }
   .translate-inner { gap: 8px; }
   .lang-pills { display: none; }
+  .footer-book-call { flex-direction: column; text-align: center; padding: 24px; }
+  .footer-book-call-text p { max-width: 100%; }
 }
 
 /* ============================
