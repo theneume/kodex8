@@ -282,6 +282,12 @@ function setLang(lang) {
 }
 
 
+/* ── 8b. COACH "BOOK A SESSION" → PREFILL CONTACT FORM ───────── */
+function prefillCoachInterest() {
+  const select = document.querySelector('#affiliate-form select[name="business"]');
+  if (select) select.value = 'coaching';
+}
+
 /* ── 9. AFFILIATE FORM SUBMISSION ────────────────────────── */
 (function initAffiliateForm() {
   const form = document.getElementById('affiliate-form');

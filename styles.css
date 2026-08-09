@@ -1397,6 +1397,59 @@ body {
   flex-shrink: 0;
 }
 
+.footer-ip-notice {
+  padding: 28px 32px;
+  margin: 8px 0 32px;
+  background: rgba(255,255,255,0.02);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.footer-ip-notice h4 {
+  font-family: var(--font-head);
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+.footer-ip-notice p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 12px;
+  max-width: 900px;
+}
+.footer-ip-notice p strong { color: rgba(255,255,255,0.65); }
+.footer-ip-list-label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  margin-bottom: 8px !important;
+}
+.footer-ip-list {
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  gap: 6px 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+.footer-ip-list li {
+  font-size: 13px;
+  color: rgba(255,255,255,0.45);
+  position: relative;
+  padding-left: 14px;
+}
+.footer-ip-list li::before {
+  content: "◆";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-size: 8px;
+  top: 4px;
+}
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;
@@ -1460,6 +1513,8 @@ body {
   .lang-pills { display: none; }
   .footer-book-call { flex-direction: column; text-align: center; padding: 24px; }
   .footer-book-call-text p { max-width: 100%; }
+  .footer-ip-notice { padding: 20px; }
+  .footer-ip-list { grid-template-columns: repeat(2, auto); }
 }
 
 /* ============================

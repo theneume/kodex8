@@ -820,7 +820,7 @@
             <span>💑 Relationships</span>
             <span>🔮 Type Compatibility</span>
           </div>
-          <a href="mailto:deepsyketech@proton.me" class="coach-cta">Book a Session →</a>
+          <a href="#affiliate" class="coach-cta" onclick="prefillCoachInterest()">Book a Session →</a>
         </div>
       </div>
 
@@ -838,7 +838,7 @@
             <span>⚔️ Power Dynamics</span>
             <span>💰 Success Patterning</span>
           </div>
-          <a href="mailto:deepsyketech@proton.me" class="coach-cta">Book a Session →</a>
+          <a href="#affiliate" class="coach-cta" onclick="prefillCoachInterest()">Book a Session →</a>
         </div>
       </div>
 
@@ -856,7 +856,7 @@
             <span>🌿 Soul-work</span>
             <span>🧬 Ancestral Patterns</span>
           </div>
-          <a href="mailto:deepsyketech@proton.me" class="coach-cta">Book a Session →</a>
+          <a href="#affiliate" class="coach-cta" onclick="prefillCoachInterest()">Book a Session →</a>
         </div>
       </div>
 
@@ -874,7 +874,7 @@
             <span>🎵 Artistic Identity</span>
             <span>✨ Expression & Style</span>
           </div>
-          <a href="mailto:deepsyketech@proton.me" class="coach-cta">Book a Session →</a>
+          <a href="#affiliate" class="coach-cta" onclick="prefillCoachInterest()">Book a Session →</a>
         </div>
       </div>
 
@@ -1054,23 +1054,24 @@
         <div class="aff-form-card">
           <h3>Request the Business Brochure</h3>
           <p>Tell us a little about yourself. We'll send you the full affiliate & coach opportunity pack within 24 hours.</p>
-          <form id="affiliate-form" onsubmit="submitAffForm(event)">
+          <form id="affiliate-form">
             <div class="form-field">
               <label>Full Name</label>
-              <input type="text" placeholder="Your name" required />
+              <input type="text" name="name" placeholder="Your name" required />
             </div>
             <div class="form-field">
               <label>Email</label>
-              <input type="email" placeholder="your@email.com" required />
+              <input type="email" name="email" placeholder="your@email.com" required />
             </div>
             <div class="form-field">
               <label>City / Country</label>
-              <input type="text" placeholder="e.g. Sydney, Australia" />
+              <input type="text" name="country" placeholder="e.g. Sydney, Australia" />
             </div>
             <div class="form-field">
               <label>I'm interested in...</label>
-              <select>
+              <select name="business">
                 <option value="">Select your path</option>
+                <option value="coaching">1:1 Coaching Session with a KODE-X Coach</option>
                 <option value="coach">Becoming a KODE-X Coach</option>
                 <option value="affiliate">Affiliate Partner Program</option>
                 <option value="both">Both — Show Me Everything</option>
@@ -1079,7 +1080,7 @@
             </div>
             <div class="form-field">
               <label>Your KODE-X Type (if known)</label>
-              <input type="text" placeholder="e.g. MIAO / The Huntress" />
+              <input type="text" name="message" placeholder="e.g. MIAO / The Huntress" />
             </div>
             <button type="submit" class="btn-primary full-width">🔮 SEND ME THE BROCHURE</button>
           </form>
@@ -1134,6 +1135,22 @@
         <p>Book a 1:1 call on his personal calendar, or reach the team any time at <a href="mailto:deepsyketech@proton.me">deepsyketech@proton.me</a>.</p>
       </div>
       <a href="https://api.leadconnectorhq.com/widget/bookings/lkbook" target="_blank" rel="noopener" class="btn-primary footer-book-call-btn">📅 BOOK A CALL WITH LEO</a>
+    </div>
+    <div class="footer-ip-notice">
+      <h4>© Copyright & Intellectual Property Notice</h4>
+      <p>The KODE-X system — including the eight (8) archetype "Signs" and all associated names, characters, artwork, portraits, illustrations, affinity zone paradigms (SS / SD / DS / DD), the underlying calculation methodology, frameworks, teachings, and systems — is the original intellectual property of <strong>Leo Kendrick</strong>. All rights reserved © 2025.</p>
+      <p class="footer-ip-list-label">The Eight KODE-X Archetypes (Signs):</p>
+      <ul class="footer-ip-list">
+        <li>Miao — The Huntress</li>
+        <li>Kenji — The Warrior</li>
+        <li>Kaito — The Alchemist</li>
+        <li>Vex — The Maiden</li>
+        <li>Jinx — The Queen</li>
+        <li>Rai — The King</li>
+        <li>Shin — The Mystic</li>
+        <li>Yuji — The Knight</li>
+      </ul>
+      <p>Sharing, quoting, and redistribution of this material (including images, character descriptions, scrolls, and the book) is permitted <strong>provided that Leo Kendrick is clearly acknowledged as the original owner and creator</strong> of the KODE-X system in any reproduction, excerpt, or derivative reference. No commercial use, resale, or claim of authorship is permitted without express written consent.</p>
     </div>
     <div class="footer-bottom">
       <div class="footer-copy">© 2025 KODE-X · Leo Kendrick IP · All rights reserved. · Contact: <a href="mailto:deepsyketech@proton.me">deepsyketech@proton.me</a></div>

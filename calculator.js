@@ -82,7 +82,7 @@ const CHARACTER_DATA = {
     image: "images/kaito.png",
     icon: "🧭",
     desc: "The Subterranean Fortress. While others exhaust themselves burning through stimulation, you conserve — and that conservation is not weakness, it is strategy. Kaito's vault runs deep. When the lights go out and the grid collapses, everyone turns to the one who stored what mattered. The Alchemist does not announce his reserves. He simply still has them when no one else does.",
-    bookFile: "mini_books/01_the_alchemist.docx"
+    bookFile: "mini_books/01_the_alchemist.pdf"
   },
   "SS_female": {
     name: "SHIN",
@@ -92,7 +92,7 @@ const CHARACTER_DATA = {
     image: "images/shin.png",
     icon: "👁️",
     desc: "You don't seek completion from the outside because you already carry a fullness that others have spent their whole lives chasing. Your clarity isn't performance — it's architecture. The Mystic reads the room not through intuition borrowed from fear, but through a stillness so deep it becomes its own kind of sight. You see what assembles beneath the surface of every silence, every shift.",
-    bookFile: "mini_books/02_the_mystic.docx"
+    bookFile: "mini_books/02_the_mystic.pdf"
   },
   "SD_male": {
     name: "YUJI",
@@ -102,7 +102,7 @@ const CHARACTER_DATA = {
     image: "images/yuji.png",
     icon: "🛡️",
     desc: "You are the one still standing when the chaos has cleared. Your baseline is unshakeable — not because the storm doesn't reach you, but because your system processes it and returns to zero before others have even finished reacting. The Knight doesn't need the roar of the crowd. His power is structural, his stability geological. You anchor the people who matter without asking for recognition.",
-    bookFile: "mini_books/03_the_knight.docx"
+    bookFile: "mini_books/03_the_knight.pdf"
   },
   "SD_female": {
     name: "VEX",
@@ -112,7 +112,7 @@ const CHARACTER_DATA = {
     image: "images/vex.png",
     icon: "✨",
     desc: "She moves like lightning across domains — restless, electric, impossible to hold in place once the spark has jumped. Vex carries the fire in a form that looks deceptively soft until you watch what she leaves behind. Her pursuit is relentless, her instincts alive to every shift in the environment. The Maiden doesn't wait to be shaped by the world. She shapes it first.",
-    bookFile: "mini_books/04_the_maiden.docx"
+    bookFile: "mini_books/04_the_maiden.pdf"
   },
   "DS_male": {
     name: "KENJI",
@@ -122,7 +122,7 @@ const CHARACTER_DATA = {
     image: "images/kenji.png",
     icon: "⚔️",
     desc: "The Combustion Engine. You launch with an intensity that other types observe in stunned silence — because when your system ignites, it burns everything in its path. Kenji doesn't wait for the signal. He is the signal. Low baseline means the vacuum is real, and it drives you toward targets with a hunger that looks like aggression to those who don't understand the architecture. That hunger is your weapon.",
-    bookFile: "mini_books/05_the_warrior.docx"
+    bookFile: "mini_books/05_the_warrior.pdf"
   },
   "DS_female": {
     name: "JINX",
@@ -132,7 +132,7 @@ const CHARACTER_DATA = {
     image: "images/jinx.png",
     icon: "⚡",
     desc: "She doesn't occupy the room. She owns it from stillness. The Queen's authority is not performed — it is radiated. Jinx carries the DS architecture at its most sovereign: explosive when she moves, impossible to track, rewrites rules mid-play. When she does strike, the signal persists long after the action. She doesn't beg entry into any game. She decides if the game is worth playing.",
-    bookFile: "mini_books/06_the_queen.docx"
+    bookFile: "mini_books/06_the_queen.pdf"
   },
   "DD_male": {
     name: "RAI",
@@ -142,7 +142,7 @@ const CHARACTER_DATA = {
     image: "images/rai.png",
     icon: "👑",
     desc: "You don't take power. Power organises itself around you. Your neurochemical architecture runs deep — signals that enter your system don't vanish, they accumulate into a force that bends the field around you. The King holds vision beyond what the moment demands. He remembers what others have already forgotten. That depth of memory, that refusal to release what matters — this is not stubbornness. It is command.",
-    bookFile: "mini_books/07_the_king.docx"
+    bookFile: "mini_books/07_the_king.pdf"
   },
   "DD_female": {
     name: "MIAO",
@@ -152,7 +152,7 @@ const CHARACTER_DATA = {
     image: "images/miao.png",
     icon: "🌊",
     desc: "She does not chase. She selects. Miao's strength is not speed — it is precision born from depth. Her system carries what others release, giving her an intelligence of emotional terrain that cannot be faked or taught. She moves through the world with the authority of a woman who has never needed permission. Independent, strong, and deliberate — the Huntress does not beg entry. She decides who is worth her presence.",
-    bookFile: "mini_books/08_the_huntress.docx"
+    bookFile: "mini_books/08_the_huntress.pdf"
   }
 };
 let selectedGender = 'male';
@@ -246,8 +246,15 @@ function displayResult(data) {
   document.querySelector('.result-img-wrap').style.borderColor = data.color;
   document.querySelector('.result-img-wrap').style.boxShadow = `0 0 30px ${data.color}44`;
   const bookBtn = document.getElementById('result-book-btn');
-  bookBtn.href = data.bookFile;
-  bookBtn.setAttribute('download', '');
+  if (data.bookFile) {
+    bookBtn.href = data.bookFile;
+    bookBtn.setAttribute('download', '');
+    bookBtn.target = '_self';
+  } else {
+    bookBtn.href = '#books';
+    bookBtn.removeAttribute('download');
+    bookBtn.target = '_self';
+  }
   bookBtn.textContent = `📖 Get The ${data.name} Scroll`;
   resultEl.classList.remove('hidden');
   resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
