@@ -246,6 +246,45 @@ function googleTranslateElementInit() {
   );
 }
 
+// Robust touch handling for lang pills: on mobile, the pills sit inside a
+// horizontally-scrollable row. A real finger tap almost always has a tiny
+// bit of movement (a few px), which makes browsers treat it as a scroll
+// gesture and SUPPRESS the synthetic "click" event entirely — so the
+// onclick="setLang(...)" attribute silently never fires. To fix this we
+// listen for touchend directly and only ignore it if the finger moved more
+// than a small threshold (a genuine swipe), otherwise we treat it as a tap
+// and call setLang() ourselves (while blocking the later ghost click so it
+// doesn't double-fire).
+(function initLangPillTouchFix() {
+  var pills = document.querySelectorAll('.lang-pill');
+  if (!pills.length) return;
+
+  pills.forEach(function (pill) {
+    var startX = 0, startY = 0, moved = false;
+
+    pill.addEventListener('touchstart', function (e) {
+      var t = e.changedTouches[0];
+      startX = t.clientX;
+      startY = t.clientY;
+      moved = false;
+    }, { passive: true });
+
+    pill.addEventListener('touchmove', function (e) {
+      var t = e.changedTouches[0];
+      if (Math.abs(t.clientX - startX) > 10 || Math.abs(t.clientY - startY) > 10) {
+        moved = true;
+      }
+    }, { passive: true });
+
+    pill.addEventListener('touchend', function (e) {
+      if (moved) return; // was a scroll/swipe, not a tap
+      e.preventDefault(); // stop the ghost click from double-firing setLang
+      var lang = pill.getAttribute('data-lang');
+      if (lang) setLang(lang);
+    });
+  });
+})();
+
 // Global setLang — called directly by pill onclick="setLang('xx')"
 function setLang(lang) {
   // 1. Update active pill
