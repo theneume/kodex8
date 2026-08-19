@@ -1142,6 +1142,163 @@ body {
 }
 
 /* ============================
+   COMMUNITY SECTION
+   ============================ */
+#community {
+  padding: 120px 0;
+  background: linear-gradient(180deg, var(--black) 0%, #0a1210 50%, var(--black) 100%);
+  position: relative;
+}
+.community-grid { margin-top: 40px; }
+.community-content {
+  max-width: 780px;
+  padding: 40px;
+  background: rgba(0,245,255,0.03);
+  border: 1px solid rgba(0,245,255,0.18);
+  border-radius: var(--radius-lg);
+}
+.community-price {
+  font-family: var(--font-head);
+  font-size: clamp(30px, 4vw, 42px);
+  color: #fff;
+  font-weight: 900;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.community-price span:first-of-type {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+}
+.community-trial-badge {
+  font-family: var(--font-body);
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.5px;
+  color: var(--accent) !important;
+  background: rgba(0,245,255,0.1);
+  border: 1px solid rgba(0,245,255,0.3);
+  padding: 5px 12px;
+  border-radius: 100px;
+}
+.community-lead {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+.community-lead strong { color: #fff; }
+.price-strike { text-decoration: line-through; color: rgba(255,255,255,0.35); }
+.price-now { color: var(--gold); }
+.community-topics {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding: 0;
+}
+.community-topics li {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+.community-perks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.perk {
+  font-size: 14px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.perk-icon { font-size: 16px; flex-shrink: 0; }
+.community-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+}
+
+.prospectus-block {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 50px;
+  align-items: center;
+  margin-top: 60px;
+  padding-top: 60px;
+  border-top: 1px solid var(--border);
+}
+.prospectus-cover-wrap { position: relative; }
+.prospectus-link {
+  display: block;
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.prospectus-link:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 30px 80px rgba(255,215,0,0.2);
+}
+.prospectus-cover { width: 100%; display: block; }
+.prospectus-download-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--gold);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: 11px;
+  letter-spacing: 2px;
+  padding: 8px 14px;
+  border-radius: 100px;
+}
+.prospectus-content h3 {
+  font-family: var(--font-head);
+  font-size: clamp(20px, 3vw, 28px);
+  color: #fff;
+  margin-bottom: 16px;
+  font-weight: 900;
+}
+.prospectus-content p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+.prospectus-content p strong { color: var(--text); }
+.prospectus-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+  .prospectus-block { grid-template-columns: 1fr; }
+  .prospectus-cover-wrap { max-width: 300px; margin: 0 auto; }
+  .community-perks { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .community-content { padding: 24px; }
+}
+
+/* ============================
    AFFILIATE SECTION
    ============================ */
 #affiliate {
@@ -1209,6 +1366,14 @@ body {
   font-size: 20px;
   font-weight: 700;
   color: #000;
+  flex-shrink: 0;
+}
+.creator-photo {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255,215,0,0.4);
+  box-shadow: 0 0 20px rgba(255,215,0,0.2);
   flex-shrink: 0;
 }
 .creator-name {
@@ -1372,6 +1537,14 @@ body {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   flex-wrap: wrap;
+}
+.footer-leo-avatar {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(0,245,255,0.35);
+  box-shadow: 0 0 16px rgba(0,245,255,0.2);
+  flex-shrink: 0;
 }
 .footer-book-call-text h4 {
   font-family: var(--font-head);
