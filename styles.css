@@ -1229,6 +1229,48 @@ body {
   text-align: center;
 }
 
+.community-free-block {
+  margin-top: 28px;
+  padding: 24px;
+  background: rgba(255,215,0,0.04);
+  border: 1px dashed rgba(255,215,0,0.35);
+  border-radius: var(--radius);
+  position: relative;
+}
+.community-free-badge {
+  display: inline-block;
+  font-family: var(--font-head);
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #000;
+  background: var(--gold);
+  padding: 4px 12px;
+  border-radius: 100px;
+  margin-bottom: 14px;
+}
+.community-free-title {
+  font-family: var(--font-head);
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.community-free-block .community-lead { margin-bottom: 20px; }
+.community-free-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.community-free-cta:hover {
+  background: rgba(255,215,0,0.1);
+  border-color: var(--gold);
+}
+
 .prospectus-block {
   display: grid;
   grid-template-columns: 320px 1fr;
